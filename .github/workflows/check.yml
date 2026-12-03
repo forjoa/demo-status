@@ -1,0 +1,41 @@
+name: check
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["sites.json", "check.mjs", ".github/workflows/check.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: node --test
+      - name: Check demos
+        id: check
+        run: node check.mjs
+        continue-on-error: true
+      - name: Commit status if it changed
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md status.json
+            git commit -m "status: $(node -e 'const s=require("./status.json");const d=s.results.filter(r=>!r.ok).map(r=>r.name);console.log(d.length?"down: "+d.join(", "):"all up")')"
+            git push
+          fi
+      - name: Fail when a demo is down
+        if: steps.check.outcome == 'failure'
+        run: exit 1

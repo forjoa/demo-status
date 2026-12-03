@@ -1,0 +1,101 @@
+{
+  "checkedAt": "2026-12-03 23:08",
+  "results": [
+    {
+      "name": "LLM toolkit playground",
+      "url": "https://llm-toolkit-playground.vercel.app",
+      "repo": "llm-toolkit-playground",
+      "ok": true,
+      "status": 200,
+      "ms": 310
+    },
+    {
+      "name": "Grounded",
+      "url": "https://grounded-citations.vercel.app",
+      "repo": "grounded",
+      "ok": true,
+      "status": 200,
+      "ms": 168
+    },
+    {
+      "name": "Pocket Agent (web)",
+      "url": "https://pocket-agent-demo.vercel.app",
+      "repo": "pocket-agent",
+      "ok": true,
+      "status": 200,
+      "ms": 263
+    },
+    {
+      "name": "Pocket Agent API",
+      "url": "https://pocket-agent-api.vercel.app/health",
+      "repo": "pocket-agent",
+      "ok": true,
+      "status": 200,
+      "ms": 424
+    },
+    {
+      "name": "Portfolio",
+      "url": "https://joaquin-trujillo-portfolio.vercel.app",
+      "repo": "new-portfolio",
+      "ok": true,
+      "status": 200,
+      "ms": 519
+    },
+    {
+      "name": "LearnLoop (web)",
+      "url": "https://learn-loop-platform.vercel.app",
+      "repo": "learn-loop",
+      "ok": true,
+      "status": 200,
+      "ms": 261
+    },
+    {
+      "name": "LearnLoop API",
+      "url": "https://learn-loop-backend.onrender.com/public/topics/status-check",
+      "repo": "learn-loop-backend",
+      "ok": true,
+      "status": 404,
+      "ms": 827
+    },
+    {
+      "name": "AI Receptionist",
+      "url": "https://chatbots-lemon.vercel.app",
+      "repo": "chatbots",
+      "ok": true,
+      "status": 200,
+      "ms": 418
+    },
+    {
+      "name": "Intelligent Document Processing",
+      "url": "https://intelligent-document-processing-eosin.vercel.app",
+      "repo": "intelligent-document-processing",
+      "ok": true,
+      "status": 200,
+      "ms": 260
+    },
+    {
+      "name": "DataForge",
+      "url": "https://dataforge-beta.vercel.app",
+      "repo": "dataforge",
+      "ok": true,
+      "status": 200,
+      "ms": 516
+    },
+    {
+      "name": "Spendly",
+      "url": "https://spendly.vercel.app",
+      "repo": "spendly",
+      "ok": true,
+      "status": 200,
+      "ms": 164
+    },
+    {
+      "name": "n8n dashboard",
+      "url": "https://n8n-dashboard-forjoas-projects.vercel.app",
+      "repo": "n8n-dashboard",
+      "ok": true,
+      "status": 200,
+      "ms": 414
+    }
+  ]
+}
