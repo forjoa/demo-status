@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22 23:08",
+  "checkedAt": "2026-12-23 06:00",
   "results": [
     {
       "name": "LLM toolkit playground",
@@ -7,7 +7,7 @@
       "repo": "llm-toolkit-playground",
       "ok": true,
       "status": 200,
-      "ms": 399
+      "ms": 167
     },
     {
       "name": "Grounded",
@@ -23,7 +23,7 @@
       "repo": "pocket-agent",
       "ok": true,
       "status": 200,
-      "ms": 272
+      "ms": 138
     },
     {
       "name": "Pocket Agent API",
@@ -31,7 +31,7 @@
       "repo": "pocket-agent",
       "ok": true,
       "status": 200,
-      "ms": 1223
+      "ms": 1496
     },
     {
       "name": "Portfolio",
@@ -39,7 +39,7 @@
       "repo": "new-portfolio",
       "ok": true,
       "status": 200,
-      "ms": 458
+      "ms": 411
     },
     {
       "name": "LearnLoop (web)",
@@ -47,15 +47,16 @@
       "repo": "learn-loop",
       "ok": true,
       "status": 200,
-      "ms": 279
+      "ms": 237
     },
     {
       "name": "LearnLoop API",
       "url": "https://learn-loop-backend.onrender.com/public/topics/status-check",
       "repo": "learn-loop-backend",
-      "ok": true,
-      "status": 404,
-      "ms": 67802
+      "ok": false,
+      "status": 429,
+      "ms": 45,
+      "error": "HTTP 429"
     },
     {
       "name": "AI Receptionist",
@@ -63,7 +64,7 @@
       "repo": "chatbots",
       "ok": true,
       "status": 200,
-      "ms": 345
+      "ms": 381
     },
     {
       "name": "Intelligent Document Processing",
@@ -71,7 +72,7 @@
       "repo": "intelligent-document-processing",
       "ok": true,
       "status": 200,
-      "ms": 317
+      "ms": 129
     },
     {
       "name": "DataForge",
@@ -79,7 +80,7 @@
       "repo": "dataforge",
       "ok": true,
       "status": 200,
-      "ms": 866
+      "ms": 585
     },
     {
       "name": "Spendly",
@@ -87,7 +88,7 @@
       "repo": "spendly",
       "ok": true,
       "status": 200,
-      "ms": 243
+      "ms": 174
     },
     {
       "name": "n8n dashboard",
@@ -95,7 +96,7 @@
       "repo": "n8n-dashboard",
       "ok": true,
       "status": 200,
-      "ms": 532
+      "ms": 284
     },
     {
       "name": "Trackshare",
@@ -103,7 +104,7 @@
       "repo": "trackshare",
       "ok": true,
       "status": 200,
-      "ms": 417
+      "ms": 284
     },
     {
       "name": "FlexiStore",
@@ -111,7 +112,7 @@
       "repo": "flexistore",
       "ok": true,
       "status": 200,
-      "ms": 532
+      "ms": 379
     },
     {
       "name": "Hours Counter",
@@ -119,7 +120,7 @@
       "repo": "hours-counter",
       "ok": true,
       "status": 200,
-      "ms": 1673
+      "ms": 1278
     },
     {
       "name": "Study helpers",
@@ -127,7 +128,7 @@
       "repo": "study-helpers",
       "ok": true,
       "status": 200,
-      "ms": 614
+      "ms": 407
     },
     {
       "name": "Vita",
@@ -135,7 +136,7 @@
       "repo": "vita",
       "ok": true,
       "status": 200,
-      "ms": 2062
+      "ms": 1794
     }
   ]
 }
